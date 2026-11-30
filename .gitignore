@@ -1,0 +1,28 @@
+# Unity-generated directories
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+# Editor and OS files
+.vscode/
+.idea/
+.vs/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+.DS_Store
+._*
+# Local exports and personal data
+/Diagnostics*/
+/Backups/
+/MiniFarm_*Backups*/
+/Saves/
+*.log
+*.tmp

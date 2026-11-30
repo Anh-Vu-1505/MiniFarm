@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: e1f960858ba148688f60aa29d211b1b6
+AudioImporter:
+  externalObjects: {}
+  serializedVersion: 7
+  defaultSettings:
+    loadType: 0
+    sampleRateSetting: 0
+    sampleRateOverride: 22050
+    compressionFormat: 0
+    quality: 0.75
+    conversionMode: 0
+    preloadAudioData: 1
+  platformSettingOverrides: {}
+  forceToMono: 1
+  normalize: 0
+  preloadAudioData: 1
+  loadInBackground: 0
+  ambisonic: 0
+  3D: 0
+  userData: Original procedural MiniFarm RC2 audio
+  assetBundleName:
+  assetBundleVariant:
